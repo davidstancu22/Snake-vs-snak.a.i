@@ -6,7 +6,7 @@ import java.awt.event.*;
 // restart
 // pause menu
 
-public class ui implements ActionListener {
+public class ui { // action listener 
     void demo() {
         JFrame frame = new JFrame("component");
         JButton button = new JButton("Ok");
